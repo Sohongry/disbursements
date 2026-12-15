@@ -97,7 +97,8 @@ app.get('/', async (c) => {
       <tr><th>account no.</th><th>account</th><th>total</th></tr>
       ${sumrows}
     </table>
-        <p><strong>Total disbursements: $${totals.total}</strong></p>
+            <p><strong>Total disbursements: $${totals.total}</strong></p>
+         
   `))
 })
 
@@ -116,7 +117,6 @@ app.post('/add', async (c) => {
   }
   return c.redirect('/')
 })
-
 // (11) the delete route goes here
 
 export default app
